@@ -1,0 +1,12 @@
+env/
+data/
+*.pt
+__pycache__/
+*.pyc
+runs/
+.ipynb_checkpoints/
+env/
+__pycache__/
+runs/
+users.db
+.streamlit/secrets.toml
